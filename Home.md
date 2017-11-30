@@ -4,7 +4,7 @@ The MSCKF_VIO package is a stereo version of MSCKF. The software takes in synchr
 
 The software is tested on Ubuntu 16.04 with ROS Kinetic.
 
-Video:[https://www.youtube.com/watch?v=OXSB8Bze0cY](https://www.youtube.com/watch?v=OXSB8Bze0cY)
+Video:[https://www.youtube.com/watch?v=OXSB8Bze0cY](https://www.youtube.com/watch?v=OXSB8Bze0cY)  
 Paper: The paper will be available soon.
 
 # License
