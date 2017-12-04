@@ -9,7 +9,7 @@ The datasets can be found at the following links. If clicking on the url below d
 Top speed at 5m/s: [mrsl.grasp.upenn.edu/ke/dataset/fla_wg_5.bag](mrsl.grasp.upenn.edu/ke/dataset/fla_wg_5.bag)  
 Top speed at 10m/s: [mrsl.grasp.upenn.edu/ke/dataset/fla_wg_10.bag](mrsl.grasp.upenn.edu/ke/dataset/fla_wg_10.bag)  
 Top speed at 15m/s: [mrsl.grasp.upenn.edu/ke/dataset/fla_wg_15.bag](mrsl.grasp.upenn.edu/ke/dataset/fla_wg_15.bag)  
-Top speed at 17.5m/s: [mrsl.grasp.upenn.edu/ke/dataset/fla_wg_175.bag](mrsl.grasp.upenn.edu/ke/dataset/fla_wg_175.bag)
+Top speed at 17.5m/s: [mrsl.grasp.upenn.edu/ke/dataset/fla_wg_175.bag](mrsl.grasp.upenn.edu/ke/dataset/fla_wg_175.bag)  
 Calibration file:[mrsl.grasp.upenn.edu/ke/dataset/camchain-imucam-fla3.yaml](mrsl.grasp.upenn.edu/ke/dataset/camchain-imucam-fla3.yaml)
 
 ## Example Images
