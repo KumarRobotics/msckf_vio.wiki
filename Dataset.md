@@ -1,6 +1,6 @@
 # Fast Flight Dataset
 
-The dataset are collectect during autonomous 300m round-trip straight line flight with different speed ranging from 5m/s to 17.5m/s. The datasets are in the form of rosbags. Each rosbag contains synchronized stereo images and IMU messages. Also, GPS messages are also recorded for ground truth. Note the GPS message is not synchronized with the images and IMU. We provide a matlab script ([http://mrsl.grasp.upenn.edu/ke/dataset/alignGPSandOdomVelocity.m](http://mrsl.grasp.upenn.edu/ke/dataset/alignGPSandOdomVelocity.m)) which align the time and yaw angle between the GPS and VIO odometry messages using the linear velocity in the x and y direction.
+The dataset are collectect during autonomous 300m round-trip straight line flight with different speed ranging from 5m/s to 17.5m/s. The datasets are in the form of rosbags. Each rosbag contains synchronized stereo images and IMU messages. Also, GPS messages are also recorded for ground truth. Note the GPS message is not synchronized with the images and IMU. We provide a matlab script ([http://mrsl.grasp.upenn.edu/ke/dataset/alignGPSandOdomVelocity.m](http://mrsl.grasp.upenn.edu/ke/dataset/alignGPSandOdomVelocity.m)) which aligns the time and yaw angle between the GPS and VIO odometry messages using the linear velocity in the x and y direction.
 
 ## Datasets
 
